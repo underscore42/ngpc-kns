@@ -177,7 +177,7 @@ static u16 idle_last;
 static u8  g_dz[G_MAX];
 static s8  g_px[G_MAX];
 static u16 g_n, g_time;
-static u8  g_trk = 0xFF, g_mach = 0xFF;
+static u8  g_trk, g_mach;          /* set in main(): no initialised data on hardware */
 static u8  r_dz[G_MAX];
 static s8  r_px[G_MAX];
 static u16 r_n, r_fr0;
@@ -1854,6 +1854,7 @@ void main(void) {
     sound_init();
     records_init();
     trk = 0; mach = 0; manual = 0; mode = MODE_RACE; open_all = 0; attract_n = 0; notes_on = 0;
+    g_trk = 0xFF; g_mach = 0xFF;
     T = &tracks[0]; M = &machs[0];
     grad = tracks[0].grad;
     front = 0; ras_adj = 1; raster_on = 1;
