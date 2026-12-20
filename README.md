@@ -2,7 +2,7 @@
 
 *KNS = Kansai Not So.* Three racing games on one cart for the Neo Geo Pocket Color, in the long tradition of PSX racers that all ran on the same engine. Original IP by Studio So Not Kansai.
 
-**Status:** first full build. It is checked on the PC harness (`tools/sim`) but not yet built with cc900 or run in Mednafen or on hardware.
+**Status:** builds with cc900 and runs in Mednafen (December 2026). Not yet tested on hardware.
 
 ![contact](screenshots/contact-1.png)
 
